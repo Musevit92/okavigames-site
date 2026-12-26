@@ -46,3 +46,10 @@ h1,h2,h3{line-height:1.2;font-weight:800;text-wrap:balance}
 .alt a{color:var(--acik);display:inline-block;padding:.55rem 0}
 .alt nav{display:flex;flex-wrap:wrap;gap:0 1.5rem}
 .alt p{margin:.6rem 0 0}
+.ust .kap{flex-wrap:wrap}
+.oyunlar{display:flex;flex-wrap:wrap;gap:0 1.4rem;margin-right:auto;margin-left:1rem}
+.oyunlar a{padding:.6rem .1rem;font-weight:700;text-decoration:none}
+.oyunlar a[aria-current]{border-bottom:3px solid var(--altin)}
+@media(max-width:44rem){.oyunlar{order:3;width:100%;margin:0}}
+.simgeli img{width:200px;margin-inline:auto;border-radius:22%}
+@media(min-width:56rem){.uclu{grid-template-columns:repeat(3,1fr);width:min(100% - 2.5rem,54rem)}}

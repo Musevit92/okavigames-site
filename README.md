@@ -5,6 +5,7 @@ Okavi Games ve Yarım Atlas (Unfinished Atlas) tanıtım sitesi. Düz HTML ve CS
 Website of Okavi Games and Unfinished Atlas. Plain HTML and CSS; no cookies, scripts or tracking.
 
 - `gizlilik`, `hesap-silme`, `kosullar`, `destek`: Türkçe. `en/`: English.
+- `yawnderland/`, `en/yawnderland/`: Yawnderland sayfaları ve gizlilik metni / game pages and privacy policy.
 - `yarimatlas/`: oyunun açtığı adresler için yönlendirmeler / redirects used by the game.
 - Yazı tipi / font: Nunito, SIL Open Font License (`assets/fonts/Nunito-OFL.txt`).
 
