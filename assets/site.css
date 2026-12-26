@@ -1,0 +1,48 @@
+@font-face{font-family:Nunito;src:url(/assets/fonts/nunito.woff2) format("woff2");font-weight:200 1000;font-display:swap}
+:root{--kagit:#EDE3CC;--acik:#F7F1E2;--murekkep:#4A3424;--lapis:#26619C;--lapis-koyu:#1B4673;--altin:#C9A227;--zencefre:#B83927}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--kagit);color:var(--murekkep);font:400 1.0625rem/1.65 Nunito,system-ui,sans-serif;overflow-wrap:break-word}
+img,video{display:block;max-width:100%;height:auto}
+a{color:var(--lapis-koyu);text-underline-offset:.15em}
+a:focus-visible,summary:focus-visible,video:focus-visible,[tabindex]:focus-visible{outline:3px solid var(--altin);outline-offset:3px}
+h1,h2,h3{line-height:1.2;font-weight:800;text-wrap:balance}
+.kap{width:min(100% - 2.5rem,68rem);margin-inline:auto}
+.atla{position:absolute;left:-999px}
+.atla:focus{left:1rem;top:1rem;background:#fff;padding:.5rem 1rem;z-index:2}
+.ust{border-bottom:2px solid var(--altin);background:var(--acik)}
+.ust .kap{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding-block:.7rem}
+.marka{display:flex;align-items:center;gap:.7rem;font-weight:800;font-size:1.2rem;color:var(--murekkep);text-decoration:none}
+.marka img{width:48px;height:48px}
+.dil{padding:.6rem .2rem;font-weight:700}
+.tanitim{background:var(--lapis-koyu);color:var(--acik);padding-block:clamp(1.5rem,5vw,3.5rem)}
+.tanitim .kap{display:grid;gap:1.5rem 3rem;align-items:center}
+.tanitim img{width:100%;border:3px solid var(--altin);border-radius:12px}
+.tanitim h1{font-size:clamp(2rem,6vw,3.1rem);margin:0 0 .6rem}
+.tanitim p{margin:0 0 1rem;font-size:1.125rem}
+.yakinda{display:inline-block;border-block:2px solid var(--altin);padding:.25rem .1rem;font-weight:800;font-size:1.25rem;color:#F3DE9A}
+@media(min-width:56rem){.tanitim .kap{grid-template-columns:1.25fr 1fr}}
+.bolum{padding-block:clamp(2rem,6vw,4rem)}
+.bolum h2{font-size:clamp(1.5rem,4vw,2.1rem);margin:0 0 1rem}
+.serit{display:flex;gap:1rem;overflow-x:auto;padding:.3rem 1.25rem 1rem;scroll-snap-type:x proximity;scroll-padding-inline:1.25rem;list-style:none;margin:0}
+.serit li{flex:0 0 min(68vw,270px);scroll-snap-align:start}
+.serit img{border-radius:14px;width:100%}
+@media(min-width:56rem){.serit{display:grid;grid-template-columns:repeat(4,1fr);gap:1.5rem;width:min(100% - 2.5rem,68rem);margin-inline:auto;padding:.3rem 0 0;overflow:visible}}
+.film{display:grid;gap:2rem 3.5rem;align-items:center}
+.film video{width:min(100%,340px);margin-inline:auto;border-radius:14px;border:3px solid var(--altin);background:var(--lapis-koyu);aspect-ratio:9/16;object-fit:cover}
+.film dl{margin:0}
+.film dt{font-weight:800;font-size:1.2rem;margin-top:1.2rem}
+.film dd{margin:.2rem 0 0}
+@media(min-width:56rem){.film{grid-template-columns:340px 1fr}}
+.metin{width:min(100% - 2.5rem,46rem);margin-inline:auto;padding-block:clamp(1.8rem,5vw,3rem)}
+.metin h1{font-size:clamp(1.8rem,6vw,2.6rem);margin:0 0 .4rem}
+.metin h2{font-size:1.4rem;margin:2.4rem 0 .5rem;padding-top:1rem;border-top:1px solid var(--altin)}
+.metin h3{font-size:1.1rem;margin:1.5rem 0 .3rem}
+.metin li{margin-block:.4rem}
+.metin ul,.metin ol{padding-left:1.4rem}
+.tarih{margin:0 0 1.5rem}
+.posta{font-size:1.35rem;font-weight:800}
+.alt{background:var(--lapis-koyu);color:var(--acik);padding-block:1.8rem}
+.alt a{color:var(--acik);display:inline-block;padding:.55rem 0}
+.alt nav{display:flex;flex-wrap:wrap;gap:0 1.5rem}
+.alt p{margin:.6rem 0 0}
